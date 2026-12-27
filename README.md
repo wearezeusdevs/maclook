@@ -26,7 +26,7 @@ Rien d'autre à installer. L'application n'est pas signée : Windows peut affich
 
 ## Revenir à Windows
 
-`Ctrl+Alt+M`, ou menu pomme puis « Passer à Windows ». La barre des tâches, le fond d'écran et la place des icônes reviennent comme avant, en 5 secondes environ.
+`Ctrl+Alt+M`, ou menu pomme puis « Passer à Windows ». La barre des tâches, le fond d'écran et la place des icônes reviennent comme avant, en 7 secondes environ.
 
 Si MacLook s'est fermé brutalement, ouvre `Remettre-Windows-normal.cmd`.
 
