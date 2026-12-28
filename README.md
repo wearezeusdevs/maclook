@@ -31,7 +31,7 @@ Rien d'autre à installer. L'application n'est pas signée : Windows peut affich
 
 Si MacLook s'est fermé brutalement, ouvre `Remettre-Windows-normal.cmd`.
 
-Pour le supprimer : décoche « Lancer MacLook au démarrage » dans le menu pomme si tu l'avais coché, reviens à Windows, puis supprime le dossier.
+Pour le supprimer : décoche « Lancer MacLook au démarrage » dans le menu pomme si tu l'avais coché, reviens à Windows, puis supprime le dossier. Si Windows dit que les polices sont utilisées, redémarre le PC avant de supprimer.
 
 ## Ce que MacLook modifie
 
