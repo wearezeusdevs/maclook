@@ -6,9 +6,9 @@ Donne à ton Windows 11 l'apparence d'un Mac. Windows reste Windows, et tout s'e
 
 ## Télécharger
 
-**[MacLook 0.1.0 pour Windows](https://github.com/wearezeusdevs/maclook/releases/tag/v0.1.0)**, préversion gratuite.
+**[MacLook 0.2.0 pour Windows](https://github.com/wearezeusdevs/maclook/releases/tag/v0.2.0)**, préversion gratuite.
 
-1. Télécharge `MacLook-windows-0.1.0.zip` et extrais-le dans un dossier que tu garderas.
+1. Télécharge `MacLook-windows-0.2.0.zip` et extrais-le dans un dossier que tu garderas.
 2. Ouvre `MacLook.exe`.
 
 Rien d'autre à installer. L'application n'est pas signée : Windows peut afficher un avertissement au premier lancement. Elle a été essayée sur Windows 11 seulement.
@@ -20,7 +20,8 @@ Rien d'autre à installer. L'application n'est pas signée : Windows peut affich
 - **Spotlight** (`Alt+Espace`) : applis, fichiers, calculs, recherche web.
 - **Launchpad** : toutes tes applis, avec une recherche.
 - **Centre de contrôle** : volume, mode sombre, réglage de l'effet de verre.
-- **Boutons rouge, jaune, vert** pour la fenêtre active.
+- **Boutons rouge, jaune, vert** dans la barre de titre de la fenêtre active. Les boutons Windows restent à droite.
+- **Police** [Inter](https://github.com/rsms/inter), proche de celle du Mac, dans MacLook et dans les titres et menus des fenêtres classiques.
 - **Widgets** : calendrier, météo, photo.
 - **Bureau** : icônes à droite, sans leur nom, et dossiers bleus.
 
@@ -35,6 +36,7 @@ Pour le supprimer : décoche « Lancer MacLook au démarrage » dans le menu pom
 ## Ce que MacLook modifie
 
 - La barre des tâches est masquée, la transparence activée et le fond d'écran remplacé, tant que MacLook tourne.
+- La police des titres et menus de Windows est changée, sans rien écrire dans le registre.
 - Les icônes du bureau sont déplacées.
 - Un petit fichier caché `desktop.ini` est ajouté dans chaque dossier du bureau, puis retiré au retour à Windows.
 
@@ -45,11 +47,13 @@ Spotlight cherche dans les noms de tes fichiers, sur ton PC seulement. MacLook s
 ## Limites de cette préversion
 
 - `Alt+Espace` n'ouvre plus le menu de fenêtre de Windows tant que MacLook tourne.
+- Dans un navigateur ou l'Explorateur, les boutons rouge, jaune, vert couvrent le début du premier onglet, et le rouge ferme toute la fenêtre. Pour les enlever : Centre de contrôle, « Boutons Mac ».
+- Les applis qui imposent leur police ne changent pas.
 - Les dossiers ailleurs que sur le bureau gardent leur couleur.
 - Un fond d'écran animé (Wallpaper Engine, par exemple) reste affiché par-dessus celui de MacLook.
 
 ## Licence
 
-Tous droits réservés, utilisation gratuite : voir [LICENSE](LICENSE). Le code source n'est pas publié.
+Tous droits réservés, utilisation gratuite : voir [LICENSE](LICENSE). Le code source n'est pas publié. La police Inter garde [sa propre licence](Inter-LICENSE.txt) (SIL OFL 1.1).
 
 MacLook n'a aucun lien avec Apple ni Microsoft. Mac et macOS sont des marques d'Apple Inc.
